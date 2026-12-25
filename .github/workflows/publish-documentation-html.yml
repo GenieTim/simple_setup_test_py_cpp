@@ -16,7 +16,7 @@ jobs:
 
     name: Build & Publish Documentation to GitHub Pages
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           submodules: "recursive"
 

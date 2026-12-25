@@ -19,7 +19,7 @@ jobs:
           - 3.8
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
         with: 
           submodules: "recursive"
 
@@ -74,7 +74,7 @@ jobs:
           - 3.8
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
         with: 
           submodules: "recursive"
 
@@ -115,7 +115,7 @@ jobs:
     name: Build 📦 for ManyLinux
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
         with: 
           submodules: "recursive"
 
@@ -157,7 +157,7 @@ jobs:
     name: Build SRC Package for Any
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
         with: 
           submodules: "recursive"
 
@@ -216,7 +216,7 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
 
       - name: Get tag
         uses: actions-ecosystem/action-get-latest-tag@v1
