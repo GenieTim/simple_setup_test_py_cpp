@@ -16,16 +16,16 @@ jobs:
 
     name: Run Python + C++ Tests on Windows
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           submodules: "recursive"
 
-      - uses: actions/setup-python@v4
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: "pip"
 
-      - uses: actions/cache@v3
+      - uses: actions/cache@v6
         with:
           path: |
             .\vendor\*-Windows
@@ -45,7 +45,7 @@ jobs:
         uses: microsoft/setup-msbuild@v1.3
 
       - name: Install choco dependencies
-        uses: crazy-max/ghaction-chocolatey@v3
+        uses: crazy-max/ghaction-chocolatey@v4
         with:
           args: install -y winflexbison3 eigen lcov
 

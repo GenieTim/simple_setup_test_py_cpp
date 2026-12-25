@@ -19,11 +19,11 @@ jobs:
 
     name: Run Python + C++ Tests
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           submodules: "recursive"
 
-      - uses: actions/cache@v3
+      - uses: actions/cache@v6
         with:
           path: |
             ./_skbuild
@@ -38,7 +38,7 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-py-3.12-
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: "pip"
@@ -62,7 +62,7 @@ jobs:
         run: genbadge coverage -i coverage.xml -o ".github/coverage.svg"
 
       - name: Upload to CodeCov
-        uses: codecov/codecov-action@v5
+        uses: codecov/codecov-action@v6
         with:
           token: ${{ secrets.CODECOV_TOKEN }} # not required for public repos
           fail_ci_if_error: false # optional (default = false)
