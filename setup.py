@@ -101,6 +101,7 @@ class CMakeBuild(build_ext):
         cmake_args.extend(
             [
                 f"-DCMAKE_LIBRARY_OUTPUT_DIRECTORY={extdir}{os.sep}",
+                f"-DPython_EXECUTABLE={sys.executable}",  # used by pybind11 >= 3
                 f"-DPYTHON_EXECUTABLE={sys.executable}",
                 f"-DCMAKE_BUILD_TYPE={cfg}",  # not used on MSVC, but no harm
             ]
