@@ -6,9 +6,10 @@ on:
     branches:
       - master
       - main
+  pull_request:
 
 concurrency:
-  group: ${{ github.workflow }}
+  group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -70,6 +71,7 @@ jobs:
 
       # Commit Coverage Badge if applicable
       - name: Verify Changed files
+        if: github.event_name != 'pull_request'
         uses: tj-actions/verify-changed-files@v20
         id: changed_files
         with:
