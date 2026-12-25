@@ -56,7 +56,7 @@ jobs:
         run: python -m build --wheel
 
       - name: Store the build
-        uses: actions/upload-artifact@v2
+        uses: actions/upload-artifact@v7
         with:
           name: python-package-distributions
           path: dist
@@ -104,7 +104,7 @@ jobs:
         run: ./bin/build-wheel.sh
 
       - name: Store the build
-        uses: actions/upload-artifact@v2
+        uses: actions/upload-artifact@v7
         with:
           name: python-package-distributions
           path: dist
@@ -146,7 +146,7 @@ jobs:
           system-packages: "bison flex"
 
       - name: Store the build
-        uses: actions/upload-artifact@v2
+        uses: actions/upload-artifact@v7
         with:
           name: python-package-distributions
           path: dist
@@ -174,7 +174,7 @@ jobs:
         run: ./bin/build-sdist.sh
 
       - name: Store the build
-        uses: actions/upload-artifact@v2
+        uses: actions/upload-artifact@v7
         with:
           name: python-package-distributions
           path: dist
