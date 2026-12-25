@@ -20,8 +20,6 @@ option(LEAK_ANALYSIS "Check for memory leaks in the test" OFF)
 if (CODE_COVERAGE)
 	set(ENABLE_COVERAGE ON)
 	set(CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/../vendor/CMake-codecov/cmake" ${CMAKE_MODULE_PATH})
-	# lcov 2 fails on source files without any function, such as simple_setup_test_py.cpp
-	set(GENINFO_EXTRA_FLAGS "--ignore-errors empty" CACHE STRING "Additional flags to pass to geninfo.")
 	find_package(codecov)
 endif()
 

@@ -3,7 +3,7 @@ cmake_policy(SET CMP0077 NEW)
 
 # set the project name
 project(simple_setup_test_py VERSION 1.0)
-add_library(simple_setup_test_py simple_setup_test_py.cpp)
+add_library(simple_setup_test_py)
 
 # specify the C++ standard
 set(CMAKE_CXX_STANDARD 20)
