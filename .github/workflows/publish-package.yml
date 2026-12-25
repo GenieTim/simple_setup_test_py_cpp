@@ -24,7 +24,7 @@ jobs:
           submodules: "recursive"
 
       - name: Set up Python
-        uses:  actions/setup-python@v4
+        uses:  actions/setup-python@v7
         with:
           cache: 'pip'
           python-version: ${{ matrix.python-version }}
@@ -79,7 +79,7 @@ jobs:
           submodules: "recursive"
 
       - name: Set up Python
-        uses:  actions/setup-python@v4
+        uses:  actions/setup-python@v7
         with:
           cache: 'pip'
           python-version: ${{ matrix.python-version }}
@@ -120,7 +120,7 @@ jobs:
           submodules: "recursive"
 
       - name: Set up Python
-        uses:  actions/setup-python@v4
+        uses:  actions/setup-python@v7
         with:
           cache: 'pip'
           python-version: "3.10"
@@ -162,7 +162,7 @@ jobs:
           submodules: "recursive"
 
       - name: Set up Python
-        uses:  actions/setup-python@v4
+        uses:  actions/setup-python@v7
         with:
           cache: 'pip'
           python-version: "3.10"
