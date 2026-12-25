@@ -48,7 +48,7 @@ jobs:
         uses: microsoft/setup-msbuild@v1.1
 
       - name: Install choco dependencies
-        uses: crazy-max/ghaction-chocolatey@v2
+        uses: crazy-max/ghaction-chocolatey@v4
         with:
           args: install -y winflexbison3 eigen
 
