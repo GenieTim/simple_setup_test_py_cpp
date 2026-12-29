@@ -45,7 +45,7 @@ jobs:
         run: pip install build
 
       - name: Add msbuild to PATH
-        uses: microsoft/setup-msbuild@v1.1
+        uses: microsoft/setup-msbuild@v1.3
 
       - name: Install choco dependencies
         uses: crazy-max/ghaction-chocolatey@v4
